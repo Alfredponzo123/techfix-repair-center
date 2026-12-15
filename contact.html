@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>TechFix Repair Center - Contact</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>TechFix Repair Center</h1>
+
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>Contact TechFix Repair Center.</p>
+
+
+<form action="#" method="post">
+    
+<label for="name">Full Name:</label><br>
+<input type="text" id="name" name="name"
+       placeholder="Enter your full name" required>
+<br><br>
+
+<label for="email">Email Address:</label><br>
+<input type="email" id="email" name="email"
+       placeholder="example@email.com" required>
+<br><br>
+
+<label for="password">Create a Password:</label><br>
+<input type="password" id="password" name="password"
+       minlength="6" placeholder="At least 6 characters" required>
+<br><br>
+
+<label for="phone">Phone Number:</label><br>
+<input type="tel" id="phone" name="phone"
+       pattern="[0-9]{10}" placeholder="10 digits only" required>
+<br><br>
+
+<p>Which device needs repair?</p>
+
+<input type="radio" id="device-phone" name="device" value="Phone" required>
+<label for="device-phone">Phone</label>
+
+<input type="radio" id="computer" name="device" value="Computer">
+<label for="computer">Computer</label>
+
+<input type="radio" id="tablet" name="device" value="Tablet">
+<label for="tablet">Tablet</label>
+<br><br>
+
+<p>What problems are you experiencing?</p>
+
+<input type="checkbox" id="screen" name="problem" value="Broken screen">
+<label for="screen">Broken screen</label><br>
+
+<input type="checkbox" id="battery" name="problem" value="Battery issue">
+<label for="battery">Battery issue</label><br>
+
+<input type="checkbox" id="software" name="problem" value="Software issue">
+<label for="software">Software issue</label>
+<br><br>
+
+<label for="service">Choose a service:</label><br>
+<select id="service" name="service" required>
+    <option value="">Select a service</option>
+    <option value="Screen repair">Screen Repair</option>
+    <option value="Battery replacement">Battery Replacement</option>
+    <option value="Software troubleshooting">Software Troubleshooting</option>
+    <option value="Other">Other</option>
+</select>
+<br><br>
+    <button type="submit">Submit Repair Request</button>
+</form>
+
+
+    <h2>Contact Us</h2>
+
+    <p>Email: <a href="mailto:info@techfixrepair.com">info@techfixrepair.com</a></p>
+
+    <p>Phone: <a href="tel:+12155550123">+1 (215) 555-0123</a></p>
+ <p>Find us here: <a href="https://www.google.com/maps" target="_blank">Google Maps</a></p>
+ 
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Phone Repairs</li>
+            <li>Computer Repairs</li>
+            <li>Tablet Repairs</li>
+            <li>Screen Replacement</li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2>Welcome to TechFix Repair Center</h2>
+        <p>We provide reliable and affordable repair services
+        for phones, computers, and tablets.</p>
+
+        <h3>Why Choose TechFix?</h3>
+        <p>Our goal is to provide quality repairs and excellent
+        customer service.</p>
+    </div>
+
+</div>
+
+</main>
+
+  <footer>
+    <p>&copy; 2026 TechFix Repair Center</p>
+  </footer>
+
+<script>
+    const form = document.querySelector("form");
+
+    form.addEventListener("submit", function(event) {
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const password = document.getElementById("password").value;
+
+        if (!email.includes("@") || !email.includes(".")) {
+            alert("Please enter a valid email address.");
+            event.preventDefault();
+            return;
+        }
+
+        if (!/^[0-9]{10}$/.test(phone)) {
+            alert("Please enter a phone number with exactly 10 digits.");
+            event.preventDefault();
+            return;
+        }
+
+        if (password.length < 6) {
+            alert("Your password must be at least 6 characters.");
+            event.preventDefault();
+            return;
+        }
+
+        alert("Your TechFix form is valid!");
+        event.preventDefault();
+    });
+</script>
+
+</body>
+</html>
